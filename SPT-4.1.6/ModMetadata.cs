@@ -40,7 +40,7 @@ public record ModMetadata : IModMetadata
     /// MAJOR for breaking changes, MINOR for backwards-compatible features,
     /// and PATCH for backwards-compatible bug fixes.
     /// </summary>
-    public SemanticVersioning.Version Version { get; init; } = new("1.2.2");
+    public SemanticVersioning.Version Version { get; init; } = new("1.2.3");
 
     /// <summary>
     /// The range of SPT versions supported by this mod.
@@ -68,7 +68,7 @@ public record ModMetadata : IModMetadata
          { "com.wtt.commonlib", new SemanticVersioning.Range("~3.0.6") },
          { "com.epicrangetime.aio", new SemanticVersioning.Range("~5.0.1") },
          { "com.eukyre.ecot", new SemanticVersioning.Range("~2.0.1") },
-         { "com.wtt.ecoattachmentemporium", new SemanticVersioning.Range("~3.0.0") },
+         { "com.wtt.ecoattachmentemporium", new SemanticVersioning.Range("~3.1.0") },
          { "com.wtt.armory", new SemanticVersioning.Range("~2.0.5") },
 };
     /// <summary>
